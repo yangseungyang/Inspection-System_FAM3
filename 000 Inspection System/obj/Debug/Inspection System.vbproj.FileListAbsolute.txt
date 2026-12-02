@@ -1732,3 +1732,31 @@ C:\Users\FAM3-ATE-J\Desktop\K号機\標準化検査装置\Inspection System\000 
 C:\Users\FAM3-ATE-J\Desktop\K号機\標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System.vbprojAssemblyReference.cache
 C:\Users\FAM3-ATE-J\Desktop\K号機\標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System.vbproj.CoreCompileInputs.cache
 C:\Users\FAM3-ATE-J\Desktop\K号機\標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System.vbproj.CopyComplete
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.vbproj.AssemblyReference.cache
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Interop.ADODB.dll
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Interop.COMCTRLEXLib.dll
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Interop.Microsoft.Office.Interop.Excel.dll
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Interop.JRO.dll
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Interop.Microsoft.Office.Core.dll
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Interop.Scripting.dll
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Interop.WMPLib.dll
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.vbproj.ResolveComReference.cache
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm001_Main.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm010_OrderInput.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm020_InspectionStartEnd.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm030_InspectionInformation.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm100_EquipmentCondition.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm110_Result.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm120_SelfCheck.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm130_ManualOperation.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm140_MaintenanceMenu.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm200_InputPass.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm500_MessagePopUp.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm501_StatusDisp.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.frm600_Reprint.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection_System.Resources.resources
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.vbproj.GenerateResource.cache
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.vbproj.CoreCompileInputs.cache
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.exe
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.xml
+C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.pdb

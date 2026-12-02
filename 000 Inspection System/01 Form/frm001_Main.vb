@@ -150,7 +150,7 @@ Public Class frm001_Main
 
         cBcd.PortSetup()
 
-        Call clsRouterLink.SendEnd(Me.SerialPort1, mSystemLog)     'Ver0.52 YSH ADD : Barcode_Router 로 검사 종료(END) 회신. EquipmentSetting.mdb RouterLink = Yes 일 때만 (md Rev 7 11-7 P3)
+        Call clsRouterLink.SendEnd(Me.SerialPort1, mAppPath & "010 EquipmentData\", Sub(m) SysLogWrite(True, m))     'Ver0.52 YSH ADD : Barcode_Router 로 검사 종료(END) 회신. 010 EquipmentData\RouterLink.mdb RouterLink = Yes 일 때만 (공통 규약 Rev 13)
 
         RemoveHandler txtBarcode(0).TextChanged, AddressOf txtBarcode_TextChanged
 
