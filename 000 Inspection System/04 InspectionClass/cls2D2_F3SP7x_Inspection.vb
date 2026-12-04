@@ -45,7 +45,7 @@ Public Class cls2D2_F3SP7x_Inspection
 
     Dim IP_U1 As String = "192.168.1.2"         '制御用FA-M3
     'Dim IP_U2 As String = "192.168.1.11"        'B側用LE     'Ver0.52 YSH DEL
-    Dim IP_U2 As String = "192.168.1.13"        'B側用LE     'Ver0.52 YSH ADD : 버스모니터 SP76(slot10) IP 변경 1.11 → 1.13 (A8 제어용 FA-M3 SP76 1.11 과 중복 회피)
+    Dim IP_U2 As String = "192.168.1.13"        'B側用LE     'Ver0.52 YSH ADD : 버스모니터 SP76 IP 변경 (A8 제어용 FA-M3 SP76 1.11 과 중복 회피)
     Dim IP_SP As String = "192.168.0.2"         '被検査用SP
 
     'Dim rs232cDMMPort As String = "COM3"        'DMMのRS232Cﾎﾟｰﾄ
@@ -1475,7 +1475,7 @@ retry1:
 
             'YC16-0Nのch11
             'Call cLnk.F3PCLinkCommunication("01" & "BWRY" & "511" & ",001,1", RecvDataLE)     'Ver0.52 YSH DEL
-            Call cLnk.F3PCLinkCommunication("01" & "BWRY" & "1111" & ",001,1", RecvDataLE)     'Ver0.52 YSH ADD : 방전저항 YC16 slot11 의 11번 (md Rev 22 16-12)
+            Call cLnk.F3PCLinkCommunication("01" & "BWRY" & "1111" & ",001,1", RecvDataLE)     'Ver0.52 YSH ADD : 방전저항 YC16 slot11 의 11번
             If cLnk.ERR_COMMENT <> "" Then
                 mErrorComment = cLnk.ERR_COMMENT
                 Throw New ApplicationException(mErrorComment)
@@ -1491,7 +1491,7 @@ retry1:
 
             'ﾘﾚｰ設定OFF
             'Call cLnk.F3PCLinkCommunication("01" & "BWRY" & "511" & ",001,0", RecvDataLE)     'Ver0.52 YSH DEL
-            Call cLnk.F3PCLinkCommunication("01" & "BWRY" & "1111" & ",001,0", RecvDataLE)     'Ver0.52 YSH ADD : 방전저항 YC16 slot11 의 11번 (md Rev 22 16-12)
+            Call cLnk.F3PCLinkCommunication("01" & "BWRY" & "1111" & ",001,0", RecvDataLE)     'Ver0.52 YSH ADD : 방전저항 YC16 slot11 의 11번
             If cLnk.ERR_COMMENT <> "" Then
                 mErrorComment = cLnk.ERR_COMMENT
                 Throw New ApplicationException(mErrorComment)

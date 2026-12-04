@@ -33,7 +33,7 @@ Public Class frm001_Main
     ' Private Const Version As String = "0.49"        '2026.08.12 HSJ
     ' Private Const Version As String = "0.50"        '2026.08.20 SYH
     'Private Const Version As String = "0.51"        '2026.08.31 SYH     'Ver0.52 YSH DEL
-    Private Const Version As String = "0.52"        '2026.10.27 YSH     'Ver0.52 YSH ADD : A8 CPU검사장치 ADD-ON (Router END 회신, DMM 34465A, 시그널타워 slot5) / md Rev 2, SystemSetting.mdb 0.52 레코드 추가
+    Private Const Version As String = "0.52"        '2026.10.27 YSH     'Ver0.52 YSH ADD
     Private EtherComNDll As New EtherComN.Dll             'Ver 0.36 GYS ADD
 
     'Class ================================================
@@ -150,7 +150,7 @@ Public Class frm001_Main
 
         cBcd.PortSetup()
 
-        Call clsRouterLink.SendEnd(Me.SerialPort1, mAppPath & "010 EquipmentData\", Sub(m) SysLogWrite(True, m))     'Ver0.52 YSH ADD : Barcode_Router 로 검사 종료(END) 회신. 010 EquipmentData\RouterLink.mdb RouterLink = Yes 일 때만 (공통 규약 Rev 13)
+        Call clsRouterLink.SendEnd(Me.SerialPort1, mAppPath & "010 EquipmentData\", Sub(m) SysLogWrite(True, m))     'Ver0.52 YSH ADD : Barcode_Router 로 검사 종료(END) 회신. 010 EquipmentData\RouterLink.mdb RouterLink = Yes 일 때만
 
         RemoveHandler txtBarcode(0).TextChanged, AddressOf txtBarcode_TextChanged
 

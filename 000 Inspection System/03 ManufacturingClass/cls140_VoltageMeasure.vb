@@ -21,7 +21,7 @@ Public Class cls140_VoltageMeasure
 
         'ﾘﾚｰ設定ON
         'Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "50" & ch & ",001,1", RecvDataLE)     'Ver0.52 YSH DEL
-        Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "110" & ch & ",001,1", RecvDataLE)     'Ver0.52 YSH ADD : 전압 ch 전환 YC16 제어 PLC slot11 (베이스 F3BU13-0N, 모듈 한 칸씩 띄움, md Rev 22 16-12)
+        Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "110" & ch & ",001,1", RecvDataLE)     'Ver0.52 YSH ADD : 전압 ch 전환
         If cLnk1.ERR_COMMENT <> "" Then
             mErrorComment = cLnk1.ERR_COMMENT
             Throw New ApplicationException(mErrorComment)
@@ -30,11 +30,11 @@ Public Class cls140_VoltageMeasure
         'DMM測定
         System.Threading.Thread.Sleep(700)         '700msecのWait
         'VoltMeasure = DMM_7555_Measure()       'Ver0.52 YSH DEL
-        VoltMeasure = cls141_DMM34465A.MeasureDCV()     'Ver0.52 YSH ADD : A8 설비 DMM 34465A(GPIB) 공용 (md Rev 2 7-1, 7-2 / 분석 v1.1 No 8)
+        VoltMeasure = cls141_DMM34465A.MeasureDCV()     'Ver0.52 YSH ADD : A8 설비 DMM 34465A(GPIB) 공용
 
         'ﾘﾚｰ設定OFF
         'Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "50" & ch & ",001,0", RecvDataLE)     'Ver0.52 YSH DEL
-        Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "110" & ch & ",001,0", RecvDataLE)     'Ver0.52 YSH ADD : 전압 ch 전환 YC16 slot11 (md Rev 22 16-12)
+        Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "110" & ch & ",001,0", RecvDataLE)     'Ver0.52 YSH ADD : 전압 ch 전환 
         If cLnk1.ERR_COMMENT <> "" Then
             mErrorComment = cLnk1.ERR_COMMENT
             Throw New ApplicationException(mErrorComment)
@@ -169,7 +169,7 @@ Public Class cls140_VoltageMeasure
         cLnk1 = New cls080_F3LinkToLE
         cLnk1.IPAdd = IP_U1
         'Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "509" & ",001,1", RecvDataLE)   'GND側設定     'Ver0.52 YSH DEL
-        Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "1109" & ",001,1", RecvDataLE)   'GND側設定     'Ver0.52 YSH ADD : GND 측 YC16 slot11 (md Rev 22 16-12)
+        Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "1109" & ",001,1", RecvDataLE)   'GND側設定     'Ver0.52 YSH ADD : GND 측 YC16
         If cLnk1.ERR_COMMENT <> "" Then
             mErrorComment = cLnk1.ERR_COMMENT
             Throw New ApplicationException(mErrorComment)
@@ -181,7 +181,7 @@ Public Class cls140_VoltageMeasure
 
         'ﾘﾚｰ設定（GND）OFF
         'Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "509" & ",001,0", RecvDataLE)   'GND側設定     'Ver0.52 YSH DEL
-        Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "1109" & ",001,0", RecvDataLE)   'GND側設定     'Ver0.52 YSH ADD : GND 측 YC16 slot11 (md Rev 22 16-12)
+        Call cLnk1.F3PCLinkCommunication("01" & "BWRY" & "1109" & ",001,0", RecvDataLE)   'GND側設定     'Ver0.52 YSH ADD : GND 측 YC16
         cLnk1 = Nothing
 
         MyBase.Finalize()

@@ -1,0 +1,42 @@
+2026-12-02 13:44:08.txt
+
+■ System information
+**************************************************
+System Name : FA-M3 ATE K号機
+System Date : 2026.10.27  System Rev. : 0.52
+System No.  : K
+
+■ Inspection condition
+**************************************************
+Start Date & Time : 2026-12-02 13:44:08
+Temperature       : 25.5 degC
+Humidity          : 23.7 %
+Operator          : KYUNG MI LEE
+Approver          : ---
+Run Mode          : AUT
+Inspection Model  : F3SP76-7S
+Inspection File   : F3SP76-7N.mdb
+
+■ Order Information
+**************************************************
+MS-CODE     : F3SP76-7S
+XJ-No       : 
+Serial No   : T14B42823
+O-I-C       : 2011691903-000070-0001
+QIC Request : 0
+
+■ Inspection
+**************************************************
+
+I92:開始準備 13:44:09
+**************************************************
+ 検査中止
+
+■ Inspection End
+**************************************************
+Result           : NG
+Memo             :  検査中止
+Inspection Time  : 00:02:59
+
+× 検査不合格 ===================================
+　①リーダを呼んで下さい

@@ -1760,3 +1760,52 @@ C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection Syste
 C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.exe
 C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.xml
 C:\Users\Administrator\Documents\Git\Inspection-System_FAM3\000 Inspection System\obj\Debug\Inspection System.pdb
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\NationalInstruments.Common.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\NationalInstruments.FieldBus.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\NationalInstruments.NI4882.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\CommonCommunicationLibrary.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\DotNetBarcode.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Interop.BARCODELib.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\stdole.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\ToY_StopWatch.pdb
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\ToY_StopWatch.xml
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Interop.ADODB.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Interop.COMCTRLEXLib.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Interop.Excel.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Interop.JRO.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Interop.Microsoft.Office.Core.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Interop.Scripting.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Interop.WMPLib.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System.vbproj.AssemblyReference.cache
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Interop.ADODB.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Interop.COMCTRLEXLib.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Interop.Excel.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Interop.JRO.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Interop.Microsoft.Office.Core.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Interop.Scripting.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Interop.WMPLib.dll
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System.vbproj.ResolveComReference.cache
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm001_Main.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm010_OrderInput.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm020_InspectionStartEnd.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm030_InspectionInformation.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm100_EquipmentCondition.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm110_Result.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm120_SelfCheck.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm130_ManualOperation.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm140_MaintenanceMenu.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm200_InputPass.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm500_MessagePopUp.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm501_StatusDisp.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.frm600_Reprint.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection_System.Resources.resources
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System.vbproj.GenerateResource.cache
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System.vbproj.CoreCompileInputs.cache
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspecti.34711B7A.Up2Date
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Inspection System_FAM3.exe.config
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Inspection System_FAM3.exe
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Inspection System_FAM3.pdb
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Debug\Inspection System_FAM3.xml
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System_FAM3.exe
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System_FAM3.xml
+C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Debug\Inspection System_FAM3.pdb

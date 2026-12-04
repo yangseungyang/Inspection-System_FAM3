@@ -19,14 +19,6 @@
 '             ● Router 규약 : 바코드 + CR 수신 → 검사 → "END" + CR 회신. 창을 앞으로 띄우는 것은 Router 가 한다
 '               END 를 보내기 전에 AllowSetForegroundWindow 로 Router 가 다시 맨 앞으로 올 수 있게 권한을 넘긴다
 '             ● 이 클래스는 예외를 밖으로 내보내지 않는다 (연동 실패가 검사를 멈추지 않게)
-'Issue      : 2026/10/27  Ver0.52    YSH       New Release
-'             근거 : FAM3 증산 대응_CPU검사장치 ADD-ON.md Rev 2  6-4, 6-9, 7-3, 7-4 / CPU검사장치_Router대응_분석_v1.1.xlsx 6_대응계획 No 5
-'             2026/10/28  Ver0.52    YSH       사용 / 미사용 모드 (RouterLink 컬럼) 추가, 로그를 클래스 안에서 처리
-'             근거 : FAM3 증산 대응_CPU검사장치 ADD-ON.md Rev 7  11-3, 11-7 (P2)
-'             2026/11/13  Ver0.52    YSH       공통판으로 교체 - 사용 여부를 EquipmentSetting.mdb RouterLink 컬럼 → RouterLink.mdb 파일로 (컬럼 삭제)
-'             근거 : Barcode_Router 연동 공통 규약.md Rev 13 / Router 연동 가이드 (Files\LinkKit)
-'             2026/11/16  Ver0.52    YSH       연동 방식을 1 가지로 통일 (COM 수신 + END 회신). HID 형 Start 삭제
-'             근거 : Barcode_Router 연동 공통 규약.md Rev 14
 '================================================================================================================================
 Imports System.Collections.Generic
 Imports System.Data.OleDb

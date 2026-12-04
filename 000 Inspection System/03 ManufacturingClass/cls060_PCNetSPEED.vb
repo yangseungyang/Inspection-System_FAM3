@@ -4,7 +4,8 @@ Public Class cls060_PCNetSPEED
     'Dim RegTree As String = "SYSTEM\CurrentControlSet\Control\Class\{4D36E972-E325-11CE-BFC1-08002bE10318}\0010"     'USB-LANｱﾀﾞﾌﾟﾀ     'Ver 0.34 JDI DEL
     'Dim RegTree As String = "SYSTEM\CurrentControlSet\Control\Class\{4D36E972-E325-11CE-BFC1-08002bE10318}\0012"     'USB-LANｱﾀﾞﾌﾟﾀ      'Ver 0.34 JDI ADD
     'Dim RegTree As String = "SYSTEM\CurrentControlSet\Control\Class\{4D36E972-E325-11CE-BFC1-08002bE10318}\0007"      'PC内臓LANｱﾀﾞﾌﾟﾀ
-    Dim RegTree As String = "SYSTEM\CurrentControlSet\Control\Class\{4D36E972-E325-11CE-BFC1-08002bE10318}\0023"     'USB-LANｱﾀﾞﾌﾟﾀ      'Ver 0.34 KDH ADD
+    'Dim RegTree As String = "SYSTEM\CurrentControlSet\Control\Class\{4D36E972-E325-11CE-BFC1-08002bE10318}\0023"     'USB-LANｱﾀﾞﾌﾟﾀ      'Ver 0.34 KDH ADD 'Ver 0.52 YSH DEL
+    Dim RegTree As String = "SYSTEM\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318}\0028"     'USB-LANｱﾀﾞﾌﾟﾀ      'Ver 0.52 YSH ADD
     Public Function VBSetRegistryString(ByVal Value As String, ByVal sKEY As String) As Boolean
         '==========================================================================================
         ' F.Name   : VBSetRegistryString
@@ -48,7 +49,8 @@ Public Class cls060_PCNetSPEED
         Dim NetCfgInstanceID As String = DirectCast(regkey.GetValue("NetCfgInstanceID"), String)
         regkey.Close()
 
-        regkey = Microsoft.Win32.Registry.LocalMachine.OpenSubKey("SYSTEM\CurrentControlSet\Control\NetWork\{4D36E972-E325-11CE-BFC1-08002BE10318}\" & NetCfgInstanceID & "\Connection", False)
+        'regkey = Microsoft.Win32.Registry.LocalMachine.OpenSubKey("SYSTEM\CurrentControlSet\Control\NetWork\{4D36E972-E325-11CE-BFC1-08002BE10318}\" & NetCfgInstanceID & "\Connection", False) 'Ver 0.52 YSH DEL
+        regkey = Microsoft.Win32.Registry.LocalMachine.OpenSubKey("SYSTEM\CurrentControlSet\Control\NetWork\{4d36e972-e325-11ce-bfc1-08002be10318}\" & NetCfgInstanceID & "\Connection", False)  'Ver 0.52 YSH ADD
         Dim PnpInstanceID As String = DirectCast(regkey.GetValue("PnpInstanceID"), String)
         regkey.Close()
 
