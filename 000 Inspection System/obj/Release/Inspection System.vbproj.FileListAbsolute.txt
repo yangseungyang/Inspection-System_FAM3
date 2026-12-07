@@ -1381,3 +1381,52 @@ C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\bin\Releas
 C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Release\Inspection System_FAM3.exe
 C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Release\Inspection System_FAM3.xml
 C:\FAM3_標準化検査装置\Inspection System\000 Inspection System\obj\Release\Inspection System_FAM3.pdb
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\NationalInstruments.Common.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\NationalInstruments.FieldBus.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\NationalInstruments.NI4882.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Inspection System_FAM3.exe.config
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Inspection System_FAM3.exe
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Inspection System_FAM3.pdb
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Inspection System_FAM3.xml
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\CommonCommunicationLibrary.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\DotNetBarcode.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Interop.BARCODELib.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\stdole.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\ToY_StopWatch.pdb
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\ToY_StopWatch.xml
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Interop.ADODB.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Interop.COMCTRLEXLib.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Interop.Excel.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Interop.JRO.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Interop.Microsoft.Office.Core.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Interop.Scripting.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\bin\Release\Interop.WMPLib.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection System.vbproj.AssemblyReference.cache
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Interop.ADODB.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Interop.COMCTRLEXLib.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Interop.Excel.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Interop.JRO.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Interop.Microsoft.Office.Core.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Interop.Scripting.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Interop.WMPLib.dll
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection System.vbproj.ResolveComReference.cache
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm001_Main.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm010_OrderInput.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm020_InspectionStartEnd.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm030_InspectionInformation.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm100_EquipmentCondition.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm110_Result.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm120_SelfCheck.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm130_ManualOperation.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm140_MaintenanceMenu.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm200_InputPass.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm500_MessagePopUp.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm501_StatusDisp.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.frm600_Reprint.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection_System.Resources.resources
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection System.vbproj.GenerateResource.cache
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection System.vbproj.CoreCompileInputs.cache
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspecti.34711B7A.Up2Date
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection System_FAM3.exe
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection System_FAM3.xml
+C:\Users\Administrator\Documents\GitHub\Inspection-System_FAM3\000 Inspection System\obj\Release\Inspection System_FAM3.pdb

@@ -177,8 +177,8 @@ Public Class cls122_FAM3_IOBUS_Ctrl
                 mIPAdd = "192.168.1.12"
                 intPortNo = 12289
             Case 2  'CPU用LE
-                'mIPAdd = "192.168.1.11"     'Ver0.52 YSH DEL
-                mIPAdd = "192.168.1.13"     'Ver0.52 YSH ADD : 버스모니터 SP76 IP 변경  (A8 제어용 FA-M3 SP76과 중복 회피)
+                'mIPAdd = "192.168.1.11"     'Ver1.00 YSH DEL
+                mIPAdd = "192.168.1.13"     'Ver1.00 YSH ADD : 버스모니터 SP76 IP 변경  (A8 제어용 FA-M3 SP76과 중복 회피)
                 intPortNo = 12289
 
                 'frmTestMain.wskUnitMain(Index).RemoteHost = "192.168.1.14"
@@ -269,8 +269,8 @@ errHandler:
 
         'I/Oゲートアレイ読み出し
         cMCOM = New cls120_SP_M_Command
-        'cMCOM.IPAdd = "192.168.1.11"     'Ver0.52 YSH DEL
-        cMCOM.IPAdd = "192.168.1.13"      'Ver0.52 YSH ADD : 버스모니터 SP76 IP 변경 (A8 제어용 FA-M3 SP76과 중복 회피)
+        'cMCOM.IPAdd = "192.168.1.11"     'Ver1.00 YSH DEL
+        cMCOM.IPAdd = "192.168.1.13"      'Ver1.00 YSH ADD : 버스모니터 SP76 IP 변경 (A8 제어용 FA-M3 SP76과 중복 회피)
         cMCOM.RemPort = 12290           'LE バイナリ形式時は 12290 にする。
 
         cMCOM.SlotNo = slot        'CPU Slot番号
@@ -930,8 +930,8 @@ errHandler:
             cLnk = Nothing
         End Try
 
-        'scmd = "01" & "BWRY" & "301" & ",001,0"     'Ver0.52 YSH DEL
-        scmd = "01" & "BWRY" & "901" & ",001,0"     'Ver0.52 YSH ADD : 버스모니터 전원 제어
+        'scmd = "01" & "BWRY" & "301" & ",001,0"     'Ver1.00 YSH DEL
+        scmd = "01" & "BWRY" & "901" & ",001,0"     'Ver1.00 YSH ADD : 버스모니터 전원 제어
         Try
             Call cLnk.F3PCLinkCommunication(scmd, rCmd)
             If cLnk.ERR_COMMENT <> "" Then
@@ -954,8 +954,8 @@ errHandler:
 
         cLnk = New cls080_F3LinkToLE
         cLnk.IPAdd = IP_U1
-        'scmd = "01" & "BWRY" & "301" & ",001,1"     'Ver0.52 YSH DEL
-        scmd = "01" & "BWRY" & "901" & ",001,1"     'Ver0.52 YSH ADD : 버스모니터 전원 제어
+        'scmd = "01" & "BWRY" & "301" & ",001,1"     'Ver1.00 YSH DEL
+        scmd = "01" & "BWRY" & "901" & ",001,1"     'Ver1.00 YSH ADD : 버스모니터 전원 제어
         Try
             Call cLnk.F3PCLinkCommunication(scmd, rCmd)
             If cLnk.ERR_COMMENT <> "" Then
@@ -992,8 +992,8 @@ errHandler:
 
         Call mSecWait(500)
 
-        'scmd = "01" & "BWRY" & "301" & ",001,1"     'Ver0.52 YSH DEL
-        scmd = "01" & "BWRY" & "901" & ",001,1"     'Ver0.52 YSH ADD : 버스모니터 전원 제어
+        'scmd = "01" & "BWRY" & "301" & ",001,1"     'Ver1.00 YSH DEL
+        scmd = "01" & "BWRY" & "901" & ",001,1"     'Ver1.00 YSH ADD : 버스모니터 전원 제어
         Try
             Call cLnk.F3PCLinkCommunication(scmd, rCmd)
             If cLnk.ERR_COMMENT <> "" Then

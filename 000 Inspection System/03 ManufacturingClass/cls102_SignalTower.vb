@@ -3,8 +3,8 @@
     Dim cLnk As cls080_F3LinkToLE
     Dim cSQL As cls010_MDB_Operation
 
-    'Dim FAM3Slot As String = "13"      'Ver0.52 YSH DEL
-    Dim FAM3Slot As String = "5"        'Ver0.52 YSH ADD : A8 설비 시그널타워(slot5)와 공용
+    'Dim FAM3Slot As String = "13"      'Ver1.00 YSH DEL
+    Dim FAM3Slot As String = "5"        'Ver1.00 YSH ADD : A8 설비 시그널타워(slot5)와 공용
 
     Dim mSigTower As Boolean
     Dim mComment As String

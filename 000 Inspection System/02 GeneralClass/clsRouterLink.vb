@@ -3,7 +3,7 @@
 'Class Name : clsRouterLink
 'Function   : 바코드 분배 프로그램(Barcode_Router) 연동 (FAM3 CPU검사) - Barcode_Router Files\LinkKit 공통판과 같은 내용
 'Framework  : .NET Framework 4.x (System.Data.OleDb, System.IO.Ports 만 사용 - 프로그램 고유 클래스에 의존하지 않음)
-'Memo       : ----------------------------- Ver0.52 YSH ADD (클래스 전체 신규) -----------------------------
+'Memo       : ----------------------------- Ver1.00 YSH ADD (클래스 전체 신규) -----------------------------
 '             ● 설정 파일 : <설정 폴더>\RouterLink.mdb > tblRouterLink (1행)
 '                 RouterLink  : "Yes" / "No"  - 첫 글자가 Y 이면 사용
 '               바코드 포트는 이 파일에 넣지 않는다 → 원래 설정 <설정 폴더>\EquipmentSetting.mdb > tblEquipmentSetting >

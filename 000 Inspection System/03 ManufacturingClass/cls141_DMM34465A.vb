@@ -3,14 +3,14 @@
 'Class Name : cls141_DMM34465A
 'Function   : 전압 측정 - A8 설비의 DMM 34465A(GPIB) 로 측정 (cls140_VoltageMeasure 의 DMM 7555 측정 대체)
 'Language   : VB2019　Framework4.8
-'Memo       : ----------------------------- Ver0.52 YSH ADD (클래스 전체 신규) -----------------------------
+'Memo       : ----------------------------- Ver1.00 YSH ADD (클래스 전체 신규) -----------------------------
 '             - A8 프로그램의 계측기 클래스를 수정 없이 그대로 사용
 '                 03 ManufacturingClass\cls103_CommMain.vb (GPIB 연결 : Setup ini 의 <DEVICEid>=0 → NI GPIB, <PARAMid>=GPIB 주소)
 '                 03 ManufacturingClass\cls240_34410A.vb   (34410A / 34465A 제어)
 '                 010 EquipmentData\Drive\Setup34410A.ini  (A8 과 같은 파일)
 '             - 측정 순서는 A8 cls2X0_A8HCA_inspection.DMMRead 와 같다 (New → Open → 레인지 설정 → GetMeasureDMM → Close)
 '             - 레인지 : K호기 DMM 7555 는 DCV 20V 고정 → 34465A 는 DCV 10V 레인지 (측정 대상 최대 VCC 5V)
-'Issue      : 2026/10/27  Ver0.52    YSH       New Release
+'Issue      : 2026/10/27  Ver1.00    YSH       New Release
 '================================================================================================================================
 
 Public Class cls141_DMM34465A
